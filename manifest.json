@@ -1,0 +1,10 @@
+{
+    "id": "telegraph-image-flymd",
+    "name": "Telegraph 图床上传",
+    "version": "1.0.0",
+    "author": "",
+    "description": "粘贴/拖拽图片自动上传 Telegraph-Image 并插入 Markdown 外链",
+    "main": "main.js",
+    "minHostVersion": "0.3.0",
+    "license": "MIT"
+}
